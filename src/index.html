@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Manage Landing Page</title>
+    <style>
+        .hamburger-line {
+            width: 25px;
+            height: 3px;
+            background-color: #333;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+        .mobile-menu-hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+    <!-- Header Section -->
+    <header class="w-full px-4 py-4 sm:px-6 sm:py-6 md:px-8 lg:px-12">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center pt-2">
+                    <img src="img/logo.svg" alt="" class="h-6 sm:h-7 md:h-8"/>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden sm:hidden md:flex lg:flex xl:flex space-x-4 lg:space-x-6 xl:space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-orange-600 text-sm lg:text-base">Pricing</a>
+                    <a href="#" class="text-gray-700 hover:text-orange-600 text-sm lg:text-base">Product</a>
+                    <a href="#" class="text-gray-700 hover:text-orange-600 text-sm lg:text-base">About Us</a>
+                    <a href="#" class="text-gray-700 hover:text-orange-600 text-sm lg:text-base">Careers</a>
+                    <a href="#" class="text-gray-700 hover:text-orange-600 text-sm lg:text-base">Community</a>
+                </nav>
+                
+                <!-- Desktop CTA Button -->
+                <a href="#" class="hidden sm:hidden md:block lg:block xl:block bg-[#ff5100] text-white px-4 py-2 lg:px-6 lg:py-3 rounded-3xl hover:bg-orange-700 text-sm lg:text-base">
+                    Get Started
+                </a>
+
+                <!-- Mobile Hamburger -->
+                <button id="menu-btn" class="block sm:block md:hidden lg:hidden xl:hidden">
+                    <div class="hamburger-line"></div>
+                    <div class="hamburger-line"></div>
+                    <div class="hamburger-line"></div>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu-hidden mt-4 sm:mt-6 md:hidden lg:hidden xl:hidden">
+                <div class="bg-white shadow-lg rounded-lg p-4 sm:p-6">
+                    <nav class="flex flex-col space-y-3 sm:space-y-4">
+                        <a href="#" class="text-gray-700 hover:text-orange-600 text-base sm:text-lg font-bold">Pricing</a>
+                        <a href="#" class="text-gray-700 hover:text-orange-600 text-base sm:text-lg font-bold">Product</a>
+                        <a href="#" class="text-gray-700 hover:text-orange-600 text-base sm:text-lg font-bold">About Us</a>
+                        <a href="#" class="text-gray-700 hover:text-orange-600 text-base sm:text-lg font-bold">Careers</a>
+                        <a href="#" class="text-gray-700 hover:text-orange-600 text-base sm:text-lg font-bold">Community</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="w-full px-4 py-8 sm:px-6 sm:py-12 md:px-8 md:py-16 lg:px-12 lg:py-20">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col-reverse items-center md:flex-row lg:flex-row xl:flex-row">
+                <!-- Hero Text -->
+                <div class="w-full mt-8 sm:mt-12 md:mt-0 md:w-1/2 lg:w-1/2 xl:w-1/2 mb-8 sm:mb-12 md:mb-32">
+                    <h1 class="max-w-md text-2xl font-bold text-center text-gray-900 sm:text-3xl md:text-left md:text-4xl lg:text-5xl xl:text-5xl mx-auto md:mx-0">
+                        Bring everyone together to build better products
+                    </h1>
+                    <p class="max-w-sm mt-4 text-base text-center text-gray-600 sm:text-lg sm:mt-6 md:text-left md:text-base lg:text-lg xl:text-lg lg:mt-8 mx-auto md:mx-0">
+                        Manage makes it simple for software teams to plan day-to-day tasks
+                        while keeping the larger team goals in view.
+                    </p>
+                    <div class="flex justify-center mt-6 sm:mt-8 md:justify-start lg:mt-10">
+                        <a href="#" class="bg-red-500 text-white px-6 py-3 sm:px-8 sm:py-4 lg:px-6 lg:py-3 rounded-full hover:bg-red-600 text-sm sm:text-base lg:text-base">
+                            Get Started
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Hero Image -->
+                <div class="w-full md:w-1/2 lg:w-1/2 xl:w-1/2">
+                    <img src="img/illustration-intro.svg" alt="" class="w-full h-auto"/>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="w-full px-4 py-8 sm:px-6 sm:py-12 md:px-8 md:py-16 lg:px-12 lg:py-20">
+        <div class="max-w-6xl mx-auto mt-4 sm:mt-6 md:mt-10">
+            <div class="flex flex-col md:flex-row lg:flex-row xl:flex-row gap-8 sm:gap-12 lg:gap-16 space-y-8 sm:space-y-12 md:space-y-0">
+                <!-- Features Text -->
+                <div class="w-full md:w-1/2 lg:w-1/2 xl:w-1/2 space-y-6 sm:space-y-8 md:space-y-12">
+                    <h2 class="max-w-md text-2xl font-bold text-center text-gray-900 sm:text-3xl md:text-left md:text-4xl lg:text-4xl xl:text-4xl mx-auto md:mx-0">
+                        What's different about Manage?
+                    </h2>
+                    <p class="max-w-sm text-base text-center text-gray-600 sm:text-lg md:text-left md:text-base lg:text-base xl:text-base mx-auto md:mx-0">
+                        Manage provides all the functionality your team needs, without the
+                        complexity. Our software is tailor-made for modern digital product
+                        teams.
+                    </p>
+                </div>
+
+                <!-- Features List -->
+                <div class="w-full md:w-1/2 lg:w-1/2 xl:w-1/2">
+                    <div class="space-y-6 sm:space-y-8 lg:space-y-8">
+                        <!-- Feature 1 -->
+                        <div class="flex flex-col space-y-3 sm:space-y-4 md:space-y-0 md:space-x-6 md:flex-row lg:flex-row xl:flex-row">
+                            <div class="rounded-l-full bg-red-100 md:bg-transparent">
+                                <div class="flex items-center space-x-2">
+                                    <div class="px-4 py-2 text-white rounded-full md:py-1 bg-red-500 text-sm sm:text-base font-bold">
+                                        01
+                                    </div>
+                                    <h3 class="text-base font-bold sm:text-lg md:mb-4 md:hidden">
+                                        Track company-wide progress
+                                    </h3>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="hidden mb-2 sm:mb-3 md:mb-4 text-base font-bold sm:text-lg md:block">
+                                    Track company-wide progress
+                                </h3>
+                                <p class="text-gray-600 text-sm sm:text-base">
+                                    See how your day-to-day tasks fit into the wider vision. Go from
+                                    tracking progress at the milestone level all the way down to the
+                                    smallest of details. Never lose sight of the bigger picture
+                                    again.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div class="flex flex-col space-y-3 sm:space-y-4 md:space-y-0 md:space-x-6 md:flex-row lg:flex-row xl:flex-row">
+                            <div class="rounded-l-full bg-red-100 md:bg-transparent">
+                                <div class="flex items-center space-x-2">
+                                    <div class="px-4 py-2 text-white rounded-full md:py-1 bg-red-500 text-sm sm:text-base font-bold">
+                                        02
+                                    </div>
+                                    <h3 class="text-base font-bold sm:text-lg md:mb-4 md:hidden">
+                                        Advanced built-in reports
+                                    </h3>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="hidden mb-2 sm:mb-3 md:mb-4 text-base font-bold sm:text-lg md:block">
+                                    Advanced built-in reports
+                                </h3>
+                                <p class="text-gray-600 text-sm sm:text-base">
+                                    Set internal delivery estimates and track progress toward
+                                    company goals. Our customisable dashboard helps you build out
+                                    the reports you need to keep key stakeholders informed.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 3 -->
+                        <div class="flex flex-col space-y-3 sm:space-y-4 md:space-y-0 md:space-x-6 md:flex-row lg:flex-row xl:flex-row">
+                            <div class="rounded-l-full bg-red-100 md:bg-transparent">
+                                <div class="flex items-center space-x-2">
+                                    <div class="px-4 py-2 text-white rounded-full md:py-1 bg-red-500 text-sm sm:text-base font-bold">
+                                        03
+                                    </div>
+                                    <h3 class="text-base font-bold sm:text-lg md:mb-4 md:hidden">
+                                        Everything you need in one place
+                                    </h3>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="hidden mb-2 sm:mb-3 md:mb-4 text-base font-bold sm:text-lg md:block">
+                                    Everything you need in one place
+                                </h3>
+                                <p class="text-gray-600 text-sm sm:text-base">
+                                    Stop jumping from one service to another to communicate, store
+                                    files, track tasks and share documents. Manage offers an
+                                    all-in-one team productivity solution.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="w-full px-4 py-8 sm:px-6 sm:py-12 md:px-8 md:py-16 lg:px-12 lg:py-20">
+        <div class="max-w-6xl mx-auto text-center mt-16 sm:mt-20 md:mt-32">
+            <h2 class="text-2xl font-bold text-gray-900 sm:text-3xl md:text-4xl lg:text-4xl">
+                What They Say About Manage
+            </h2>
+            
+            <div class="mt-12 sm:mt-16 md:mt-24">
+                <div class="flex flex-col mt-8 sm:mt-12 md:mt-24 md:flex-row md:space-x-6 lg:space-x-6 xl:space-x-6 space-y-8 md:space-y-0">
+                    <!-- Testimonial 1 -->
+                    <div class="flex flex-col items-center p-6 sm:p-8 space-y-4 sm:space-y-6 rounded-lg bg-gray-100 md:w-1/3 lg:w-1/3 xl:w-1/3">
+                        <img src="img/avatar-anisha.png" class="w-16 sm:w-20 -mt-8 sm:-mt-10 md:-mt-14" alt="" />
+                        <h5 class="text-lg font-bold sm:text-xl">Anisha Li</h5>
+                        <p class="text-sm text-gray-600 sm:text-base">
+                            "Manage has supercharged our team's workflow. The ability to
+                            maintain visibility on larger milestones at all times keeps
+                            everyone motivated."
+                        </p>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="hidden flex-col items-center p-6 sm:p-8 space-y-4 sm:space-y-6 rounded-lg bg-gray-100 md:flex md:w-1/3 lg:w-1/3 xl:w-1/3">
+                        <img src="img/avatar-ali.png" class="w-16 sm:w-20 -mt-8 sm:-mt-10 md:-mt-14" alt="" />
+                        <h5 class="text-lg font-bold sm:text-xl">Ali Bravo</h5>
+                        <p class="text-sm text-gray-600 sm:text-base">
+                            "We have been able to cancel so many other subscriptions since
+                            using Manage. There is no more cross-channel confusion and
+                            everyone is much more focused."
+                        </p>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="hidden flex-col items-center p-6 sm:p-8 space-y-4 sm:space-y-6 rounded-lg bg-gray-100 md:flex md:w-1/3 lg:w-1/3 xl:w-1/3">
+                        <img src="img/avatar-richard.png" class="w-16 sm:w-20 -mt-8 sm:-mt-10 md:-mt-14" alt="" />
+                        <h5 class="text-lg font-bold sm:text-xl">Richard Watts</h5>
+                        <p class="text-sm text-gray-600 sm:text-base">
+                            "Manage has supercharged our team's workflow. The ability to
+                            maintain visibility on larger milestones at all times keeps
+                            everyone motivated."
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 sm:mt-12 md:mt-16 lg:mt-16">
+                <a href="#" class="bg-red-500 text-white px-6 py-3 sm:px-8 sm:py-4 lg:px-6 lg:py-3 rounded-full hover:bg-red-600 text-sm sm:text-base lg:text-base">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="w-full bg-red-500 px-4 py-12 sm:px-6 sm:py-16 md:px-8 md:py-20 lg:px-12 lg:py-24">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col items-center justify-between space-y-8 sm:space-y-12 md:py-12 md:flex-row md:space-y-0 lg:flex-row lg:space-y-0">
+                <h2 class="text-3xl font-bold text-center text-white sm:text-4xl md:text-left md:text-4xl lg:text-5xl xl:text-4xl max-w-xl">
+                    Simplify how your team works today
+                </h2>
+                <div class="flex-shrink-0">
+                    <a href="#" class="bg-white text-red-500 px-6 py-3 sm:px-8 sm:py-4 lg:px-6 lg:py-3 rounded-full hover:bg-gray-100 text-sm sm:text-base lg:text-base font-normal shadow-2xl">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="w-full bg-slate-900 px-4 py-8 sm:px-6 sm:py-12 md:px-8 md:py-16 lg:px-12 lg:py-20">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col-reverse space-y-reverse space-y-8 sm:space-y-12 md:flex-row md:space-y-0 md:justify-between lg:flex-row lg:space-y-0">
+                
+                <!-- Logo and Social Links -->
+                <div class="flex flex-col-reverse items-center space-y-reverse space-y-6 sm:space-y-8 md:flex-col md:space-y-0 md:space-y-reverse-0 md:items-start lg:flex-col lg:items-start md:space-y-12">
+                    <div class="text-center text-white text-sm block sm:block md:hidden lg:hidden my-6">
+                        Copyright &copy; 2022, All Rights Reserved
+                    </div>
+                    <div>
+                        <img src="img/logo-white.svg" class="h-8" alt="" />
+                    </div>
+                    <div class="flex justify-center space-x-4 sm:space-x-4 md:justify-start">
+                        <a href="#" class="hover:opacity-75">
+                            <img src="img/icon-facebook.svg" alt="" class="h-8" />
+                        </a>
+                        <a href="#" class="hover:opacity-75">
+                            <img src="img/icon-youtube.svg" alt="" class="h-8" />
+                        </a>
+                        <a href="#" class="hover:opacity-75">
+                            <img src="img/icon-twitter.svg" alt="" class="h-8" />
+                        </a>
+                        <a href="#" class="hover:opacity-75">
+                            <img src="img/icon-pinterest.svg" alt="" class="h-8" />
+                        </a>
+                        <a href="#" class="hover:opacity-75">
+                            <img src="img/icon-instagram.svg" alt="" class="h-8" />
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="flex justify-around space-x-16 sm:space-x-20 md:space-x-32 lg:space-x-32 xl:space-x-32">
+                    <div class="flex flex-col space-y-3 sm:space-y-3">
+                        <a href="#" class="text-white hover:text-orange-400 text-sm sm:text-base">Home</a>
+                        <a href="#" class="text-white hover:text-orange-400 text-sm sm:text-base">Pricing</a>
+                        <a href="#" class="text-white hover:text-orange-400 text-sm sm:text-base">Products</a>
+                        <a href="#" class="text-white hover:text-orange-400 text-sm sm:text-base">About</a>
+                    </div>
+                    <div class="flex flex-col space-y-3 sm:space-y-3">
+                        <a href="#" class="text-white hover:text-orange-400 text-sm sm:text-base">Careers</a>
+                        <a href="#" class="text-white hover:text-orange-400 text-sm sm:text-base">Community</a>
+                        <a href="#" class="text-white hover:text-orange-400 text-sm sm:text-base">Privacy Policy</a>
+                    </div>
+                </div>
+
+                <!-- Newsletter and Copyright -->
+                <div class="flex flex-col justify-between space-y-6 sm:space-y-8">
+                    <form class="w-full">
+                        <div class="flex space-x-3">
+                            <input type="text" 
+                                class="flex-1 px-4 py-2 sm:px-4 sm:py-2 rounded-full focus:outline-none text-gray-900 text-sm sm:text-base" 
+                                placeholder="Updated in your inbox" />
+                            <button class="px-6 py-2 sm:px-6 sm:py-2 text-white rounded-full bg-red-500 hover:bg-red-600 focus:outline-none text-sm sm:text-base">
+                                Go
+                            </button>
+                        </div>
+                    </form>
+                    <div class="hidden text-white text-sm md:block lg:block">
+                        Copyright &copy; 2022, All Rights Reserved
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
